@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.python.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+boto3 = "==1.34.131"
+botocore = "==1.34.131"
+aws-cdk-lib = "==2.95.1"
+awswrangler = "==3.4.2"
+constructs = "==10.3.0"
+
+[dev-packages]
+pytest = "==7.4.0"
+safety = "==3.0.1"
+bandit = "==1.7.5"
+
+[requires]
+python_version = "3.9"
